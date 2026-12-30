@@ -9,8 +9,7 @@ function Navbar() {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
-    { name: 'Software', path: '/software' },
-    { name: 'Hardware', path: '/hardware' },
+    { name: 'Work', path: '/work' },
     { name: 'Resume', path: '/resume' },
   ];
 
